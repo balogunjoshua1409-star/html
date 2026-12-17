@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AfriHarvest | African Food Market</title>
+  <link rel="stylesheet" href="Afriharvest.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#" class="logo">
+      <span class="logo-icon">🌿</span>
+      <span>Afri<span class="orange">Harvest</span>
+        <small>AFRICAN FOOD MARKETPLACE</small>
+      </span>
+    </a>
+
+    <form class="search" id="searchForm">
+      <input id="searchInput"
+        type="search" placeholder="Search for products...">
+      <button type="submit">Search</button>
+    </form>
+
+    <button class="header-link" id="accountButton">
+      <span class="round-icon">♙</span>
+      <span>Login<br><b>Account</b></span>
+    </button>
+
+    <button class="header-link" id="cartButton">
+      <span class="round-icon">🛒</span>
+      <span>Your Cart<br><b>Cart (<span id="cartCount">0</span>)</b></span>
+    </button>
+
+    <select id="currency" aria-label="Choose currency">
+      <option value="NGN">₦ NGN</option>
+      <option value="GBP">£ GBP</option>
+      <option value="EUR">€ EUR</option>
+    </select>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav class="navigation">
+    <a href="#categories">☰ Browse Categories</a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#benefits">Vendors</a>
+      <a href="#newsletter">Blog</a>
+    </div>
+    <span class="offer">◷ Save 10% on your first order!</span>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-main">
+        <span class="eyebrow">MARKET FRESH</span>
+        <h1>Fresh African food, delivered with care.</h1>
+        <p>
+          Discover trusted produce, pantry staples, and spice
+          bundles from verified vendors across the continent.
+        </p>
+        <div class="hero-buttons">
+          <a href="#shop" class="button primary">Shop Market</a>
+          <a href="#benefits" class="button secondary">Meet Vendors</a>
+        </div>
+        <span class="basket-note">POPULAR BASKET · Soup ingredients</span>
+      </div>
+
+      <div class="hero-side">
+        <article class="promo">
+          <span class="eyebrow">WEEKEND OFFER</span>
+          <h2>Spice bundles from ₦2,500</h2>
+          <p>Rich flavours for jollof, stew, soup and grill nights.</p>
+          <a href="#shop">Explore →</a>
+        </article>
+        <article class="promo vendor-promo">
+          <span class="eyebrow">VENDOR SPOTLIGHT</span>
+          <h2>Shop trusted farm picks</h2>
+          <p>Fresh vegetables and pantry staples from local sellers.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="shop-section" id="shop">
+      <aside class="filters" id="categories">
+        <h2>⚙ Filters</h2>
+        <label for="categoryFilter">CATEGORY</label>
+        <select id="categoryFilter">
+          <option value="all">All categories</option>
+          <option value="Dried Foods">Dried Foods</option>
+          <option value="Snacks & Packaged Foods">Snacks & Packaged Foods</option>
+          <option value="Grains">Grains</option>
+          <option value="Oils & Cooking Ingredients">Oils & Cooking Ingredients</option>
+        </select>
+
+        <label for="maxPrice">MAXIMUM PRICE (₦)</label>
+        <input type="number" id="maxPrice"
+          placeholder="Enter maximum price" min="0">
+
+        <button id="clearFilters" class="button secondary full">
+          Clear filters
+        </button>
+      </aside>
+
+      <div class="products-area">
+        <div class="section-heading">
+          <div>
+            <h2>Shop AfriHarvest Products</h2>
+            <p id="productCount">5 products</p>
+          </div>
+          <select id="sortBy" aria-label="Sort products">
+            <option value="default">Sort by</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div id="emptyMessage" class="empty" hidden>
+          <h3>No products match those filters</h3>
+          <p>Try another search or clear your filters.</p>
+          <button id="emptyClear" class="button primary">
+            Clear filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits" id="benefits">
+      <article><span>🚚</span><h3>Fast Delivery</h3><p>Quick dispatch</p></article>
+      <article><span>▣</span><h3>Safe Payment</h3><p>Secure checkout</p></article>
+      <article><span>◇</span><h3>Daily Offers</h3><p>Fresh deals</p></article>
+      <article><span>ⓘ</span><h3>Need Help?</h3><p>Customer support</p></article>
+      <article><span>☆</span><h3>Curated Items</h3><p>Trusted picks</p></article>
+    </section>
+
+    <!-- SHIPPING -->
+    <section class="shipping">
+      <div>
+        <span class="eyebrow">SHIPPING ESTIMATE</span>
+        <h2>Delivery to your doorstep</h2>
+        <p>Choose a destination to view the sample delivery cost.</p>
+      </div>
+      <div class="shipping-box">
+        <label for="country">Delivery country</label>
+        <select id="country">
+          <option value="Nigeria">Nigeria</option>
+          <option value="Ghana">Ghana</option>
+          <option value="United Kingdom">United Kingdom</option>
+          <option value="Lagos">Lagos</option>
+          <option value="Ibandan">Ibandan</option>
+          <option value="Abeokuta">Abeokuta</option>
+          <option value="United state of america">United state of america</option>
+          <option value="Abuja">Abuja</option>
+          <option value="Kano">Kano</option>
+          <option value="Kaduna">Kaduna</option>
+          <option value="Sokoto">Sokoto</option>
+          <option value="Zambia"></option>
+          <option value="Ijebu-ode">Ijebu-ode</option>
+          <option value=""></option>
+        </select>
+        <p id="shippingPrice" class="shipping-price">₦90,000 shipping</p>
+        <p id="shippingTime">Delivery to Nigeria: 1–5 business days</p>
+        <small>Sample estimate. Actual rates depend on delivery settings.</small>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <footer class="newsletter" id="newsletter">
+      <div>
+        <span class="eyebrow">STAY IN THE LOOP</span>
+        <h2>Get fresh deals in your inbox</h2>
+        <p>Market offers, seasonal drops and useful AfriHarvest updates.</p>
+      </div>
+      <form id="newsletterForm">
+        <input type="text" placeholder="Your name (optional)">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit" class="button primary">Subscribe</button>
+        <p id="newsletterMessage" aria-live="polite"></p>
+      </form>
+    </footer>
+  </main>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay" hidden>
+    <section class="cart-panel">
+      <button id="closeCart" class="close-button">✕ Close</button>
+      <h2>Your Shopping Cart</h2>
+      <div id="cartItems"></div>
+      <h3 id="cartTotal">Total: ₦0</h3>
+      <p class="small-note">
+        Demo cart only. Online payment is not connected.
+      </p>
+    </section>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
